@@ -1,0 +1,5 @@
+sec_cache/
+sec_firm_years_raw.csv
+sec_firm_years_clean.csv
+__pycache__/
+.ipynb_checkpoints/
